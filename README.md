@@ -1,0 +1,1 @@
+This Python code implements the Cox–Ross–Rubinstein (CRR) binomial tree model to price European and American options. It builds the stock price tree, computes option payoffs at maturity, and then uses backward induction under the risk-neutral measure to calculate option values.
